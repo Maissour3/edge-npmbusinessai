@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://npmbusinessai.onrender.com/sitemap.xml
